@@ -5,12 +5,18 @@ date: 2026-12-20
 categories: 软件
 ---
 
-## 一、 问题根源认知
+> **先说结论**
+>
+> 使用 Adobe 的软件，比如Lightroom、Photoshop在最近2026年11月份之后，会出现大面积防盗板弹窗，根本原因是是由 **Adobe Genuine Software Client (AGS)** **.exe**引起，要删除掉这个软件所在文件夹，并且同时安装火绒软件，阻止后面可能死灰复燃的情况具体步骤如下。
+
+
+
+## 一、 问题根源
 
 1. **弹窗元凶**：截图中的“YOU NO LONGER HAVE ACCESS TO THIS APP”及“55% off”促销弹窗，是由 **Adobe Genuine Software Client (AGS)** 引起的。
 2. **目录区分**：
-   - Lightroom 本体路径：`C:\adobe\Adobe Lightroom Classic`
-   - AGS 验证组件真实路径：`C:\Program Files (x86)\Common Files\Adobe\AdobeGCClient`
+   - Lightroom 本体路径：`C:\adobe\Adobe Lightroom Classic`（这是我自己新建文件夹，固定安装到这里的路径，其他人的默认自动安装路径是不一样的，所以你需要先找到自己的软件，安装路径在哪里。）
+   - AGS 验证组件真实路径：`C:\Program Files (x86)\Common Files\Adobe\AdobeGCClient`（这个路径文件夹中的组件是 Adobe 自动生成的。）
 3. **核心难点**：AGS 是独立后台服务/进程，退出 Lightroom 界面并不会关闭它；且它有自动拉起机制，直接用 Everything 可能因索引或路径偏差搜不到，直接删除会报“文件正在使用”。
 
 ## 二、 第一步：彻底清除 AdobeGCClient（解决弹窗与后台驻留）
