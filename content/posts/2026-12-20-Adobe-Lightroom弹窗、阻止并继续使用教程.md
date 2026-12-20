@@ -15,7 +15,7 @@ categories: 软件
 
 ## 一、 问题根源
 
-1. **弹窗元凶**：截图中的“YOU NO LONGER HAVE ACCESS TO THIS APP”及“55% off”促销弹窗，是由 **Adobe Genuine Software Client (AGS)** 引起的。
+1. **弹窗元凶**：“YOU NO LONGER HAVE ACCESS TO THIS APP”及“55% off”促销弹窗，是由 **Adobe Genuine Software Client (AGS)** 引起的。
 2. **目录区分**：
    - Lightroom 本体路径：`C:\adobe\Adobe Lightroom Classic`（这是我自己新建文件夹，固定安装到这里的路径，其他人的默认自动安装路径是不一样的，所以你需要先找到自己的软件，安装路径在哪里。）
    - AGS 验证组件真实路径：`C:\Program Files (x86)\Common Files\Adobe\AdobeGCClient`（这个路径文件夹中的组件是 Adobe 自动生成的。）
